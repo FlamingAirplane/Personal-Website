@@ -1,6 +1,6 @@
 # Personal Website
 
-Adine Johnson's portfolio, live at <https://flamingairplane.github.io/Personal-Website/>.
+Adine Johnson's portfolio, live at <https://adine.me/>.
 
 It comes in two versions, chosen by the "Fun or Standard?" question on a
 first visit:
@@ -16,7 +16,7 @@ Everything written on the site lives in one data file:
 [`nextjs_space/content/site-content.json`](nextjs_space/content/site-content.json)
 (profile, projects, jobs, and the title/particle/cursor settings).
 
-**Easiest way: the admin page** at `/Personal-Website/admin/`. It has tabs for
+**Easiest way: the admin page** at `/admin/`. It has tabs for
 Games, Sound, Work, Profile & Resume, and Title/Particles/Cursor. Saving puts a
 change in your draft (kept in the browser). **Preview** opens the real site with
 the draft in a new tab, and it updates as you save. **Publish** commits the draft
@@ -71,8 +71,8 @@ builds the site on every pull request, and builds and publishes it on every
 push to `main`. In the repository settings, Pages must have its source set to
 "GitHub Actions".
 
-The site is built to live under `/Personal-Website`. To move it to a custom
-domain, build with `NEXT_PUBLIC_BASE_PATH=""` (there is a note in the
+The site is built to live at root `/` on the custom domain <https://adine.me/>
+(`NEXT_PUBLIC_BASE_PATH=""` and `NEXT_PUBLIC_SITE_URL="https://adine.me"` in the
 workflow file).
 
 ## Where things are

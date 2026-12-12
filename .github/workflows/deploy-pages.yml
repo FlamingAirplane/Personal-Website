@@ -34,8 +34,10 @@ jobs:
           cache: npm
           cache-dependency-path: nextjs_space/package-lock.json
       - run: npm ci
-      # For a custom domain, add:  env: { NEXT_PUBLIC_BASE_PATH: "" }
       - run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ""
+          NEXT_PUBLIC_SITE_URL: "https://adine.me"
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
